@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bible Journey 2027</title><link rel="manifest" href="/manifest.json"><link rel="apple-touch-icon" href="/icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Literata:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fdfdfb;--ink:#161616;--mute:#6b6b6b;--red:#a3211d;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#141414;--ink:#eee;--mute:#999;--red:#f0776f}}
+body{margin:0 auto;max-width:30rem;padding:2rem 1.25rem;background:var(--bg);color:var(--ink);font:1rem/1.6 Literata,Georgia,serif}
+h1{font-size:2.4rem;line-height:1.15;margin:.3rem 0 1rem;font-weight:400}h2{font-size:1.1rem;margin:0}
+small{color:var(--mute)}section{margin-top:3rem}
+button{font:inherit;background:none;border:1px solid var(--ink);color:var(--ink);padding:.5rem 1rem;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.nav{display:flex;justify-content:space-between;align-items:center}.nav button{border:0}
+#grid{display:grid;grid-template-columns:repeat(7,1fr);text-align:center;gap:.25rem}
+#grid button{border:0;padding:.4rem 0}
+#grid button.lec{color:var(--red);font-weight:600}#grid button.now{outline:1px solid var(--red)}
+#grid button.read{text-decoration:line-through;color:var(--mute)}#grid button[aria-current]{background:var(--ink);color:var(--bg)}
+label{display:block;padding:.3rem 0}
+</style></head><body>
+<small id="date"></small><h1 id="passage">Loading…</h1><button id="mark"></button>
+<section><div class="nav"><button id="prev" aria-label="Previous month">←</button><h2 id="month"></h2><button id="next" aria-label="Next month">→</button></div><div id="grid"></div></section>
+<section><h2>Lectures</h2><div id="lectures"></div></section>
+<section><h2>Reminders</h2>
+<label><input type="checkbox" value="morning"> Morning, around 7:00</label>
+<label><input type="checkbox" value="midday"> Midday, around 13:00</label>
+<label><input type="checkbox" value="night"> Night, around 21:00</label>
+<button id="save">Save reminders</button><p><small id="msg">Addis Ababa time. On iPhone, add this site to your home screen first.</small></p></section>
+<script src="/app.js"></script></body></html>
